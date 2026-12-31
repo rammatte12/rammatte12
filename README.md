@@ -1,16 +1,69 @@
-## Hi there 👋
+👋 Hi there, I'm Ram Matte !
 
-<!--
-**rammatte12/rammatte12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Aspiring Software Developer | Tech Enthusiast | Lifelong Learner
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently pursuing my BETECH in CSE at GHRECE Nagpur. I'm passionate about technology, programming, and exploring new possibilities in the world of software development.
+
+I enjoy learning new technologies, building projects, solving problems, and continuously improving my technical skills.
+
+---
+
+🙋‍♂️ About Me
+
+- 🎓 Education: BTECH-CSE
+- 🏫 College: GHRCE,NAGPUR
+- 💻 Currently Learning: C++
+- 🔭 Currently Working On: NA
+- 🎯 Career Goal: To become a skilled software developer.
+- 🎸 Hobbies: PLAY VIDEO GAMES(competitive)
+- ⚡ Fun Fact: Always curious, always learning!
+
+---
+
+💻 Tech Stack & Skills
+
+Languages:
+
+- C,C++,python
+
+Tools & Technologies:
+
+- AI TOOLS(chatgpt,gemini,claude)
+
+Other Skills:
+
+- 
+
+---
+
+🎯 Interests
+
+- Software Development
+- Exploring New Technologies
+- Problem Solving
+- Open Source Contributions
+- towards game developement
+
+---
+
+
+🌐 Connect With Me
+
+- GitHub: rammatte12
+- LinkedIn: Ram Matte
+- Instagram: @ram.matte_
+- Email: rammatte2@gmail.com
+
+---
+
+✨ A Little Reminder
+
+"Code. Learn. Build. Repeat."
+
+Thanks for visiting my profile! Feel free to explore my repositories and projects.
+
+Happy Coding! 💻🚀
+
+
